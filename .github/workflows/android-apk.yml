@@ -48,9 +48,10 @@ jobs:
           retention-days: 30
 
       - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
-          name: RAFI DEV Voice Changer ${{ github.ref_name }}
+          tag_name: v0.1.${{ github.run_number }}
+          name: RAFI DEV Voice Changer v0.1.${{ github.run_number }}
           generate_release_notes: true
           files: android/app/build/outputs/apk/debug/*.apk
