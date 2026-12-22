@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "dev.rafi.voicechanger"
+    namespace = "com.rafidev.voicechanger"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "dev.rafi.voicechanger"
+        applicationId = "com.rafidev.voicechanger"
         minSdk = 28
         targetSdk = 35
         versionCode = 1

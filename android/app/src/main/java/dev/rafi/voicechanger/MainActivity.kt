@@ -1,4 +1,4 @@
-package dev.rafi.voicechanger
+package com.rafidev.voicechanger
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
