@@ -1,3 +1,4 @@
+pub mod jni_bridge;
 //! Platform-independent mono PCM DSP engine.
 //! All scratch/delay memory is allocated in VoiceEngine::new; process() allocates nothing.
 //! Pitch shifting uses two cross-faded variable-delay grains. This is a practical
